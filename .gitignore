@@ -1,0 +1,4 @@
+server/node_modules/*
+VIDEO_WALKTHROUGH_SCRIPT.md
+edtech_task_manager_prd.md
+.env
